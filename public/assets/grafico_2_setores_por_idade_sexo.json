@@ -1,0 +1,76 @@
+{
+  "title": "Distribuição Setorial do Trabalho Infantil por Faixa Etária e Sexo",
+  "figure": "Fig. 16",
+  "type": "stacked_bar_chart",
+  "description": "Distribuição percentual das crianças em trabalho infantil por setor de atividade econômica (agricultura, indústria, serviços), faixa etária e sexo.",
+  "data": {
+    "5-11_years": {
+      "total": {
+        "agriculture": 68,
+        "industry": 7,
+        "services": 25
+      },
+      "girls": {
+        "agriculture": 66,
+        "industry": 7,
+        "services": 28
+      },
+      "boys": {
+        "agriculture": 70,
+        "industry": 8,
+        "services": 22
+      }
+    },
+    "12-14_years": {
+      "total": {
+        "agriculture": 61,
+        "industry": 14,
+        "services": 25
+      },
+      "girls": {
+        "agriculture": 62,
+        "industry": 12,
+        "services": 26
+      },
+      "boys": {
+        "agriculture": 61,
+        "industry": 15,
+        "services": 24
+      }
+    },
+    "15-17_years": {
+      "total": {
+        "agriculture": 41,
+        "industry": 26,
+        "services": 33
+      },
+      "girls": {
+        "agriculture": 45,
+        "industry": 16,
+        "services": 40
+      },
+      "boys": {
+        "agriculture": 39,
+        "industry": 30,
+        "services": 30
+      }
+    },
+    "5-17_years_total": {
+      "total": {
+        "agriculture": 61,
+        "industry": 13,
+        "services": 27
+      },
+      "girls": {
+        "agriculture": 61,
+        "industry": 9,
+        "services": 29
+      },
+      "boys": {
+        "agriculture": 60,
+        "industry": 15,
+        "services": 25
+      }
+    }
+  }
+}

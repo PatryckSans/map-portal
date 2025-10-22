@@ -1,0 +1,12 @@
+{
+  "navigation": {
+    "maps": "Mapas",
+    "charts": "Gráficos",
+    "dashboard": "Dashboard"
+  },
+  "common": {
+    "loading": "Carregando...",
+    "error": "Erro",
+    "retry": "Tentar novamente"
+  }
+}

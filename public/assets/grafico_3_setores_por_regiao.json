@@ -1,0 +1,38 @@
+{
+  "title": "Distribuição Regional do Trabalho Infantil por Setor Econômico",
+  "figure": "Fig. 17",
+  "type": "stacked_bar_chart",
+  "description": "Distribuição percentual das crianças em trabalho infantil por setor de atividade e região geográfica (SDG regions).",
+  "data": {
+    "sub_saharan_africa": {
+      "agriculture": 70,
+      "industry": 8,
+      "services": 22
+    },
+    "northern_africa_western_asia": {
+      "agriculture": 42,
+      "industry": 17,
+      "services": 41
+    },
+    "central_southern_asia": {
+      "agriculture": 46,
+      "industry": 26,
+      "services": 28
+    },
+    "eastern_southeastern_asia": {
+      "agriculture": 48,
+      "industry": 18,
+      "services": 34
+    },
+    "latin_america_caribbean": {
+      "agriculture": 46,
+      "industry": 16,
+      "services": 37
+    },
+    "world_total": {
+      "agriculture": 61,
+      "industry": 13,
+      "services": 27
+    }
+  }
+}

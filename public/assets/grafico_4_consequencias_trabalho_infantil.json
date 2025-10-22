@@ -1,0 +1,33 @@
+{
+  "title": "Consequências do Trabalho Infantil – Abandono Escolar",
+  "figure": "Fig. 24",
+  "type": "pie_or_bubble_chart",
+  "description": "Percentual de crianças de 5 a 14 anos fora da escola, por sexo e região, segundo a situação de trabalho infantil ou trabalho perigoso.",
+  "data": {
+    "girls": {
+      "hazardous_work_not_attending": 45,
+      "child_labour_not_attending": 30
+    },
+    "boys": {
+      "hazardous_work_not_attending": 49,
+      "child_labour_not_attending": 32
+    },
+    "asia_pacific": {
+      "hazardous_work_not_attending": 61,
+      "child_labour_not_attending": 42
+    },
+    "latin_america_caribbean": {
+      "hazardous_work_not_attending": 33,
+      "child_labour_not_attending": 20
+    },
+    "sub_saharan_africa": {
+      "hazardous_work_not_attending": 48,
+      "child_labour_not_attending": 29
+    },
+    "total_world": {
+      "hazardous_work_not_attending": 47,
+      "child_labour_not_attending": 31,
+      "not_in_child_labour_not_attending": 8.0
+    }
+  }
+}

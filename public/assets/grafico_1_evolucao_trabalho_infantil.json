@@ -1,0 +1,57 @@
+{
+  "title": "Evolução do Trabalho Infantil ao Longo do Tempo (2000–2024)",
+  "figure": "Fig. 2",
+  "type": "line_chart",
+  "description": "Número (em milhões) e porcentagem de crianças de 5 a 17 anos em situação de trabalho infantil e trabalho perigoso ao longo do tempo.",
+  "data": [
+    {
+      "year": 2000,
+      "child_labour_million": 245.5,
+      "child_labour_percent": 16.0,
+      "hazardous_work_million": 170.5,
+      "hazardous_work_percent": 11.1
+    },
+    {
+      "year": 2004,
+      "child_labour_million": 222.3,
+      "child_labour_percent": 14.2,
+      "hazardous_work_million": 128.4,
+      "hazardous_work_percent": 8.2
+    },
+    {
+      "year": 2008,
+      "child_labour_million": 215.2,
+      "child_labour_percent": 13.6,
+      "hazardous_work_million": 115.3,
+      "hazardous_work_percent": 7.3
+    },
+    {
+      "year": 2012,
+      "child_labour_million": 168.0,
+      "child_labour_percent": 10.6,
+      "hazardous_work_million": 85.3,
+      "hazardous_work_percent": 5.4
+    },
+    {
+      "year": 2016,
+      "child_labour_million": 151.6,
+      "child_labour_percent": 9.6,
+      "hazardous_work_million": 72.5,
+      "hazardous_work_percent": 4.6
+    },
+    {
+      "year": 2020,
+      "child_labour_million": 160.0,
+      "child_labour_percent": 9.6,
+      "hazardous_work_million": 79.0,
+      "hazardous_work_percent": 4.7
+    },
+    {
+      "year": 2024,
+      "child_labour_million": 137.6,
+      "child_labour_percent": 7.8,
+      "hazardous_work_million": 54.0,
+      "hazardous_work_percent": 3.1
+    }
+  ]
+}
